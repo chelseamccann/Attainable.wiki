@@ -1,0 +1,1 @@
+Attainable is an app that allows high school students to input their GPA and see the results of colleges that they can currently apply to. The colleges will be shown on a map, which will allow for filtering as well. The student can also input a target GPA, which will show update results showing colleges that would be added if they attain that target GPA by the time they apply. 
